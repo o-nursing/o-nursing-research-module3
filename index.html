@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>O.Nursing — Research Module 3: Steps of Research — Question Bank</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1B3A5C; --navy-d:#122A44; --sky:#5B8DB8; --sky-l:#EAF2F8; --sky-m:#E3EDF5;
+  --cream:#F2F7FB; --ink:#22303C; --mut:#5a6b7c;
+  --green:#2e7d4f; --green-bg:#e6f4ec; --red:#b3261e; --red-bg:#fdecea; --gold:#C9A227;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:'Tajawal',sans-serif; background:var(--cream); color:var(--ink); min-height:100vh;}
+.wrap{max-width:760px; margin:0 auto; padding:0 18px 40px; width:100%;}
+header{padding:20px 0 8px; text-align:center;}
+.brand{font-family:'Great Vibes',cursive; font-size:34px; color:var(--navy); line-height:1;}
+.brand .dot{color:var(--sky);}
+.brand .star{color:var(--sky); font-size:20px; vertical-align:middle;}
+.sub{font-size:13px; color:var(--mut); margin-top:4px;}
+.rule{height:2px; background:linear-gradient(90deg,transparent,var(--sky),transparent); margin:12px auto 0; max-width:420px;}
+.card{background:#fff; border:1px solid #cfdde9; border-radius:16px; padding:20px; margin-top:16px; box-shadow:0 2px 10px rgba(27,58,92,.06);}
+h1{font-size:21px; color:var(--navy); line-height:1.5;}
+h1 .en{font-size:15px; color:var(--mut); display:block; font-weight:500;}
+h2{font-size:18px; color:var(--navy); line-height:1.5;}
+.meta{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;}
+.pill{background:var(--sky-l); color:var(--navy-d); border:1px solid var(--sky); border-radius:20px; padding:4px 12px; font-size:13px; font-weight:700;}
+.pill.soft{background:var(--cream); border-color:#cfdde9;}
+.levels{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px;}
+.lvl{border:1.5px solid var(--sky); background:#fff; color:var(--navy); border-radius:20px; padding:7px 16px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit;}
+.lvl.on{background:var(--navy); color:#fff; border-color:var(--navy);}
+.btn{display:block; width:100%; background:var(--navy); color:#fff; border:none; border-radius:12px; padding:14px; font-size:17px; font-weight:800; cursor:pointer; font-family:inherit; margin-top:16px;}
+.btn:hover{background:var(--navy-d);}
+.btn.ghost{background:#fff; color:var(--navy); border:1.5px solid var(--navy); margin-top:10px;}
+.btn:disabled{opacity:.5; cursor:default;}
+.small{font-size:13px; color:var(--mut); text-align:center; margin-top:10px; line-height:1.7;}
+.reg{margin-top:14px;}
+.reg label{display:block; font-size:14px; font-weight:700; color:var(--navy); margin:10px 0 4px;}
+.reg input[type=text]{width:100%; border:1.5px solid #cfdde9; border-radius:12px; padding:12px 14px; font-family:inherit; font-size:15px;}
+.reg input[type=text]:focus{outline:2px solid var(--sky);}
+.reg .err{color:var(--red); font-size:13.5px; font-weight:700; margin-top:8px; min-height:18px;}
+.mode-row{display:flex; gap:8px; margin-top:6px;}
+.mode-btn{flex:1; border:1.5px solid var(--sky); background:#fff; color:var(--navy); border-radius:12px; padding:10px; font-size:15px; font-weight:700; cursor:pointer; font-family:inherit;}
+.mode-btn.on{background:var(--navy); color:#fff; border-color:var(--navy);}
+.dur-row{display:flex; align-items:center; gap:12px; margin-top:8px;}
+.dur-row input[type=range]{flex:1; accent-color:var(--navy);}
+.dur-val{font-weight:800; color:var(--navy); white-space:nowrap; min-width:64px; text-align:center;}
+.dur-custom{width:90px; border:1.5px solid #cfdde9; border-radius:10px; padding:8px; font-family:inherit; font-size:14px;}
+.prog{height:8px; background:#e8eef4; border-radius:8px; overflow:hidden; margin-top:16px;}
+.prog i{display:block; height:100%; background:linear-gradient(90deg,var(--sky),var(--navy)); width:0%; transition:width .3s;}
+.qtop{display:flex; justify-content:space-between; align-items:center; margin-top:14px; font-size:13px; color:var(--mut); font-weight:700; gap:8px; flex-wrap:wrap;}
+.badge{font-size:12px; font-weight:800; border-radius:12px; padding:3px 10px;}
+.badge.easy{background:#e6f4ec; color:var(--green);}
+.badge.med{background:#fdf3d7; color:#8a6d00;}
+.badge.hard{background:#fdecea; color:var(--red);}
+.timer{font-size:14px; font-weight:800; color:var(--navy);}
+.timer.low{color:var(--red);}
+.q{font-size:18px; font-weight:700; line-height:1.8; margin-top:12px; direction:ltr; text-align:left;}
+.opts{margin-top:14px; display:flex; flex-direction:column; gap:10px;}
+.opt{border:1.5px solid #cfdde9; background:#fff; border-radius:12px; padding:12px 14px; font-size:16px; cursor:pointer; text-align:left; direction:ltr; font-family:inherit; line-height:1.5;}
+.opt:hover{border-color:var(--sky);}
+.opt.correct{border-color:var(--green); background:var(--green-bg);}
+.opt.wrong{border-color:var(--red); background:var(--red-bg);}
+.opt:disabled{cursor:default;}
+.tf{display:flex; gap:10px; margin-top:14px;}
+.tf .opt{flex:1; text-align:center; font-weight:800; font-size:17px;}
+.hintbtn{background:var(--sky-l); color:var(--navy-d); border:1px solid var(--sky); border-radius:10px; padding:8px 14px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit; margin-top:14px;}
+.hint{display:none; background:#fffbe6; border:1px dashed var(--gold); border-radius:10px; padding:10px 14px; margin-top:10px; font-size:14px; line-height:1.8;}
+.hint.show{display:block;}
+.explain{display:none; border-radius:10px; padding:12px 14px; margin-top:12px; font-size:14.5px; line-height:1.9;}
+.explain.show{display:block;}
+.explain.ok{background:var(--green-bg); border:1px solid var(--green);}
+.explain.no{background:var(--red-bg); border:1px solid var(--red);}
+.explain b{color:var(--navy);}
+.score-ring{width:150px; height:150px; margin:10px auto; position:relative;}
+.score-ring svg{transform:rotate(-90deg);}
+.score-ring .pct{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:34px; font-weight:800; color:var(--navy);}
+.res-line{text-align:center; font-size:16px; line-height:2;}
+.res-line b{color:var(--navy);}
+table.res{width:100%; border-collapse:collapse; margin-top:12px; font-size:14px;}
+table.res td, table.res th{border:1px solid #cfdde9; padding:8px; text-align:center;}
+table.res th{background:var(--navy); color:#fff;}
+.hidden{display:none !important;}
+footer{text-align:center; font-size:12px; color:var(--mut); margin-top:26px; line-height:1.8;}
+/* flashcards + special cards */
+.flash{border:1.5px solid #cfdde9; border-radius:12px; padding:14px; margin-top:12px; background:#fff;}
+.flash .fq{font-size:16px; font-weight:700; line-height:1.7;}
+.flash .frev{display:none; margin-top:10px; background:var(--sky-l); border:1px solid var(--sky); border-radius:10px; padding:10px 14px; font-size:14.5px; line-height:1.8;}
+.flash .frev.show{display:block;}
+.flash .fbtn{background:var(--sky-l); color:var(--navy-d); border:1px solid var(--sky); border-radius:10px; padding:8px 14px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit; margin-top:10px;}
+.us-tag{display:inline-block; background:var(--navy); color:#fff; font-size:12px; font-weight:800; border-radius:10px; padding:2px 9px; margin-bottom:6px;}
+.note{font-size:13px; color:var(--mut); line-height:1.8; margin-top:10px;}
+/* O.Nursing — QR-only: no copying, no printing */
+body{ -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none; }
+input, textarea{ -webkit-user-select:text; -moz-user-select:text; -ms-user-select:text; user-select:text; }
+#print-note{ display:none; }
+@media print{ body *{ display:none !important; } #print-note{ display:block !important; text-align:center; font-size:16px; font-weight:700; color:#1b3a5c; margin-top:40%; } }
+
+/* ---- HOME: two-column layout with sticky registration side panel (2026-12-02) ---- */
+#home.home-layout{display:flex; gap:18px; align-items:flex-start;}
+#home .home-main{flex:1; min-width:0;}
+#tq-side{flex:0 0 264px; position:sticky; top:16px; background:var(--sky-l); border:1.5px solid var(--sky); border-radius:12px; padding:16px;}
+#tq-side .reg{margin-top:0;}
+#tq-side #btn-start{width:100%;}
+#tq-side.hidden{display:none;}
+@media (max-width:860px){
+  #home.home-layout{flex-direction:column;}
+  #tq-side{position:static; flex:none; width:100%; order:-1; padding:12px 14px;}
+}
+
+/* ---- GOOGLE FORMS ROUNDS (2026-12-02) ---- */
+.rounds{display:flex; flex-direction:column; gap:12px; margin-top:12px;}
+.round{display:block; border:1.5px solid var(--sky); border-radius:12px; padding:14px; background:var(--sky-l); text-decoration:none; color:var(--ink);}
+.round:hover{border-color:var(--navy);}
+.round-tag{display:inline-block; background:var(--navy); color:#fff; font-size:12px; font-weight:800; border-radius:10px; padding:2px 9px; margin-bottom:6px;}
+.round-title{display:block; font-size:16px; font-weight:700; line-height:1.6; color:var(--navy);}
+.round-meta{display:block; font-size:13px; color:var(--mut); margin-top:4px;}
+.am-opts{margin:10px 0 0 22px; font-weight:500; line-height:1.7;}
+.am-opts li{margin-top:4px;}
+#rounds-filter{margin-top:12px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="star">✦</span> O<span class="dot">.</span>Nursing <span class="star">✦</span></div>
+    <div class="sub">Research — Module 3: Steps of Research • Special Notes question bank</div>
+    <div class="rule"></div>
+  </header>
+
+  <!-- HOME -->
+  <div id="home" class="card home-layout">
+    <div class="home-main">
+    <h1>Module 3: Steps of Research<span class="en">Research — Steps of the Research: the 12 steps with their requirements</span></h1>
+    <div class="meta">
+      <span class="pill">19 questions</span>
+      <span class="pill">41 Google Forms Rounds</span>
+      <span class="pill soft">Multiple choice + True / False</span>
+      <span class="pill soft">Graded: easy → medium → hard</span>
+    </div>
+    <p style="margin-top:12px; font-size:14.5px; line-height:1.9;">Scored questions from the notes above: the 12 steps of research in order and the requirements of each step — with a <b>hint</b> for each question and an explanation after answering.</p>
+    <div class="levels" id="levels">
+      <button class="lvl on" data-lvl="all">All (19)</button>
+      <button class="lvl" data-lvl="easy">Easy (7)</button>
+      <button class="lvl" data-lvl="med">Medium (7)</button>
+      <button class="lvl" data-lvl="hard">Hard (5)</button>
+    </div>
+    <button class="btn ghost hidden" id="btn-resume">Continue where you stopped</button>
+    <div class="small" id="home-stats"></div>
+    <p class="note">Server timer &amp; response Sheet: not connected yet — your attempt is saved on this device only until the Module 3 Sheet is created.</p>
+    </div>
+    <aside id="tq-side">
+    <div class="reg">
+      <label for="reg-name">Name (required)</label>
+      <input type="text" id="reg-name" placeholder="Your full name" autocomplete="name">
+      <label for="reg-num">Course number (required)</label>
+      <input type="text" id="reg-num" placeholder="Your course number" inputmode="numeric">
+      <label>Mode</label>
+      <div class="mode-row">
+        <button type="button" class="mode-btn on" id="mode-timed" data-mode="timed">Timed</button>
+        <button type="button" class="mode-btn" id="mode-untimed" data-mode="untimed">Untimed</button>
+      </div>
+      <div id="dur-block">
+        <label for="dur-slider">Duration</label>
+        <div class="dur-row">
+          <input type="range" id="dur-slider" min="30" max="180" step="30" value="30">
+          <span class="dur-val" id="dur-val">30 min</span>
+        </div>
+        <label for="dur-custom">Or custom minutes</label>
+        <input type="number" class="dur-custom" id="dur-custom" min="5" max="300" placeholder="e.g. 45">
+      </div>
+      <div class="err" id="reg-err"></div>
+    </div>
+    <button class="btn" id="btn-start">Start the questions →</button>
+    </aside>
+  </div>
+
+  <!-- QUIZ -->
+  <div id="quiz" class="card hidden">
+    <div class="prog"><i id="prog-fill"></i></div>
+    <div class="qtop"><span id="q-count"></span><span id="q-badge"></span><span id="q-score"></span><span class="timer" id="q-timer"></span></div>
+    <div class="q" id="q-stem"></div>
+    <div id="q-body"></div>
+    <button class="hintbtn" id="btn-hint">💡 Hint</button>
+    <div class="hint" id="q-hint"></div>
+    <div class="explain" id="q-explain"></div>
+    <button class="btn hidden" id="btn-next">Next question →</button>
+    <button class="btn hidden" id="btn-finish">Show result</button>
+  </div>
+
+  <!-- RESULTS -->
+  <div id="results" class="card hidden" style="text-align:center;">
+    <h1>Result</h1>
+    <div class="score-ring">
+      <svg width="150" height="150" viewBox="0 0 150 150">
+        <circle cx="75" cy="75" r="65" fill="none" stroke="#e8eef4" stroke-width="10"/>
+        <circle id="ring-fg" cx="75" cy="75" r="65" fill="none" stroke="#1B3A5C" stroke-width="10" stroke-linecap="round" stroke-dasharray="408" stroke-dashoffset="408"/>
+      </svg>
+      <div class="pct" id="res-pct">0%</div>
+    </div>
+    <div class="res-line" id="res-line"></div>
+    <div class="small" id="res-meta"></div>
+    <table class="res" id="res-table"></table>
+    <button class="btn" id="btn-retry">Retry the questions</button>
+    <button class="btn ghost" id="btn-home">Back to Module 3</button>
+  </div>
+
+  <!-- ESSAY FLASHCARDS (question only — no model answers) -->
+  <div class="card" id="essay-sec">
+    <h2>Written questions — flashcards</h2>
+    <p class="note">Answer each question to yourself, then reveal where to check it in the notes. No model answers are printed here — check your answer against the notes above.</p>
+    <div class="flash"><div class="fq">Q20 — Enumerate the 12 steps of research in order.</div><button class="fbtn">Where to check</button><div class="frev">Notes §1 + §2 table — the 12 steps of research in order, [1] to [12].</div></div>
+    <div class="flash"><div class="fq">Q21 — Enumerate the requirements of developing a research idea.</div><button class="fbtn">Where to check</button><div class="frev">Notes §2, step [1] — the requirements of developing a research idea.</div></div>
+    <div class="flash"><div class="fq">Q22 — Enumerate the requirements of reviewing the literature, including the medical electronic databases named in the book.</div><button class="fbtn">Where to check</button><div class="frev">Notes §2, step [2] — the requirements of reviewing the literature, including the databases.</div></div>
+    <div class="flash"><div class="fq">Q23 — What are the requirements of piloting the study, and what is the purpose of piloting?</div><button class="fbtn">Where to check</button><div class="frev">Notes §2, step [5] — the requirements of piloting the study and what piloting is for.</div></div>
+    <div class="flash"><div class="fq">Q24 — Enumerate the requirements of data analysis, including the statistical analysis software named in the book.</div><button class="fbtn">Where to check</button><div class="frev">Notes §2, step [10] — the requirements of data analysis, including the software.</div></div>
+    <div class="flash"><div class="fq">Q25 — Enumerate the requirements of writing manuscript and the requirements of publication — and state which requirement belongs to which step.</div><button class="fbtn">Where to check</button><div class="frev">Notes §2, steps [11] and [12] — manuscript requirements vs publication requirements (see the Repeated trap: journal selection and presentation skills belong to publication).</div></div>
+  </div>
+
+  <!-- SPECIAL O.NURSING QUESTIONS -->
+  <div class="card" id="special-sec">
+    <h2>Special O.Nursing Questions</h2>
+    <p class="note">Extra questions on the same notes — tap to reveal the answer.</p>
+    <div class="flash"><span class="us-tag">US-1</span><div class="fq">Step [4] — planning for the study: writing the study protocol is done…</div><button class="fbtn">Show answer</button><div class="frev"><b>According to the template of the institution.</b> (Notes §2, step [4].)</div></div>
+    <div class="flash"><span class="us-tag">US-2</span><div class="fq">Step [5] — piloting the study: piloting pilots the process of…</div><button class="fbtn">Show answer</button><div class="frev"><b>Data collection, data entry, and data analysis to find potential problems that were not considered in the study protocol.</b> (Notes §2, step [5].)</div></div>
+    <div class="flash"><span class="us-tag">US-3</span><div class="fq">Step [6] — gaining ethical approval means complying with…</div><button class="fbtn">Show answer</button><div class="frev"><b>The requirements and guidelines of your institution Ethics Committee (EC) or Institutional Review Board (IRB).</b> (Notes §2, step [6].)</div></div>
+    <div class="flash"><span class="us-tag">US-4</span><div class="fq">Step [8] — the data collection tools named in the book are…</div><button class="fbtn">Show answer</button><div class="frev"><b>Google form online survey, mails, phone.</b> (Notes §2, step [8].)</div></div>
+    <div class="flash"><span class="us-tag">US-5</span><div class="fq">Step [9] — data entry uses…</div><button class="fbtn">Show answer</button><div class="frev"><b>MS Excel, Google sheets, etc.</b> (Notes §2, step [9].)</div></div>
+    <div class="flash"><span class="us-tag">US-6</span><div class="fq">Step [10] — the statistical analysis software named in the book is…</div><button class="fbtn">Show answer</button><div class="frev"><b>SPSS, R, STATA, SAS.</b> (Notes §2, step [10].)</div></div>
+    </div>
+
+  <!-- GOOGLE FORMS ROUNDS — FLASHCARDS (Phase 10, 2026-12-02) -->
+  <div class="card" id="rounds-flash-sec">
+    <h2>Google Forms Rounds — flashcards</h2>
+    <p class="note">The earlier chapter Form’s 41 questions as flashcards — tap to reveal the correct answer and the Form’s own explanation. The Form itself is still linked below in “Google Forms Rounds”.</p>
+    <div class="levels" id="rounds-filter">
+      <button class="lvl on" data-group="all">All (41)</button>
+      <button class="lvl" data-group="0">بحث 3 - Step of Research (41)</button>
+    </div>
+    <p class="note" id="rounds-count">Showing 41 of 41 cards</p>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R1 — Step 1 in research, according to the file, is:<ol class="am-opts" type="a"><li>Developing a research idea</li><li>Reviewing the literature</li><li>Formulating the hypothesis</li><li>Planning for the study</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Developing a research idea</b><p>Explanation from the book: The file lists step 1: developing a research idea.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R2 — Developing a research idea requires, according to the file:<ol class="am-opts" type="a"><li>Critical thinking, clinical background, being a keen observer during clinical practice, and reading clinical research</li><li>Only critical thinking</li><li>Only clinical background</li><li>Only reading clinical research</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Critical thinking, clinical background, being a keen observer during clinical practice, and reading clinical research</b><p>Explanation from the book: The file lists step 1 requirements: critical thinking, clinical background, keen observer during clinical practice, reading clinical research.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R3 — Step 2 in research, according to the file, is:<ol class="am-opts" type="a"><li>Reviewing the literature</li><li>Developing a research idea</li><li>Formulating the hypothesis</li><li>Piloting the study</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Reviewing the literature</b><p>Explanation from the book: The file lists step 2: reviewing the literature.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R4 — Reviewing the literature requires, according to the file:<ol class="am-opts" type="a"><li>Finding keywords of the research question, developing the search strategy, searching medical electronic databases, and using key words</li><li>Only finding keywords</li><li>Only searching one database</li><li>Only developing a search strategy, with no searching</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Finding keywords of the research question, developing the search strategy, searching medical electronic databases, and using key words</b><p>Explanation from the book: The file lists step 2 requirements: finding keywords, developing search strategy, searching medical electronic databases, using key words.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R5 — Medical electronic databases mentioned in the file for reviewing literature include:<ol class="am-opts" type="a"><li>PubMed, Cochrane, Google Scholar, EBSCO, EMBASE, SCOPUS, Web of Knowledge, etc.</li><li>Only PubMed</li><li>Only Google Scholar</li><li>Only Cochrane</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: PubMed, Cochrane, Google Scholar, EBSCO, EMBASE, SCOPUS, Web of Knowledge, etc.</b><p>Explanation from the book: The file lists databases: PubMed, Cochrane, Google Scholar, EBSCO, EMBASE, SCOPUS, Web of Knowledge, etc.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R6 — Step 3 in research, according to the file, is:<ol class="am-opts" type="a"><li>Formulating the hypothesis</li><li>Reviewing the literature</li><li>Planning for the study</li><li>Piloting the study</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Formulating the hypothesis</b><p>Explanation from the book: The file lists step 3: formulating the hypothesis.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R7 — Formulating the hypothesis requires, according to the file:<ol class="am-opts" type="a"><li>Being aware of the types of hypotheses</li><li>Ignoring types of hypotheses</li><li>Only formulating, with no awareness</li><li>Only awareness, with no formulation</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Being aware of the types of hypotheses</b><p>Explanation from the book: The file lists step 3 requirement: being aware of types of hypotheses.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R8 — Step 4 in research, according to the file, is:<ol class="am-opts" type="a"><li>Planning for the study</li><li>Formulating the hypothesis</li><li>Piloting the study</li><li>Gaining ethical approval</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Planning for the study</b><p>Explanation from the book: The file lists step 4: planning for the study.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R9 — Planning for the study requires, according to the file:<ol class="am-opts" type="a"><li>Discussing the study details with your team, and writing the study protocol according to the template of the institution</li><li>Only discussing details, with no protocol</li><li>Only writing a protocol, with no discussion</li><li>Neither discussion nor protocol</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Discussing the study details with your team, and writing the study protocol according to the template of the institution</b><p>Explanation from the book: The file lists step 4 requirements: discussing study details with team, writing study protocol according to institution template.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R10 — Step 5 in research, according to the file, is:<ol class="am-opts" type="a"><li>Piloting the study</li><li>Planning for the study</li><li>Gaining ethical approval</li><li>Study implementation</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Piloting the study</b><p>Explanation from the book: The file lists step 5: piloting the study.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R11 — Piloting the study, according to the file, means piloting the process of:<ol class="am-opts" type="a"><li>Data collection, data entry, and data analysis to find potential problems that were not considered in the study protocol</li><li>Only data collection</li><li>Only data entry</li><li>Only data analysis</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Data collection, data entry, and data analysis to find potential problems that were not considered in the study protocol</b><p>Explanation from the book: The file states piloting: piloting data collection, data entry, data analysis to find potential problems not considered in protocol.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R12 — Step 6 in research, according to the file, is:<ol class="am-opts" type="a"><li>Gaining ethical approval</li><li>Piloting the study</li><li>Study implementation</li><li>Data collection</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Gaining ethical approval</b><p>Explanation from the book: The file lists step 6: gaining ethical approval.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R13 — Gaining ethical approval, according to the file, means complying with:<ol class="am-opts" type="a"><li>Requirements and guidelines of your institution Ethics Committee (EC) or Institutional Review Board (IRB)</li><li>Only your own guidelines, with no committee</li><li>Only EC, with no IRB</li><li>Only IRB, with no EC</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Requirements and guidelines of your institution Ethics Committee (EC) or Institutional Review Board (IRB)</b><p>Explanation from the book: The file states step 6: complying with requirements and guidelines of institution Ethics Committee or Institutional Review Board.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R14 — Step 7 in research, according to the file, is:<ol class="am-opts" type="a"><li>Study implementation</li><li>Gaining ethical approval</li><li>Data collection</li><li>Data entry</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Study implementation</b><p>Explanation from the book: The file lists step 7: study implementation.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R15 — Study implementation, for an interventional study, according to the file, includes clinical skills of:<ol class="am-opts" type="a"><li>Screening, subjects enrollment, implementation of intervention, data collection, and data entry</li><li>Only screening</li><li>Only enrollment</li><li>Only intervention</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Screening, subjects enrollment, implementation of intervention, data collection, and data entry</b><p>Explanation from the book: The file lists step 7 clinical skills: screening, subjects enrollment, implementation of intervention, data collection, data entry.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R16 — Step 8 in research, according to the file, is:<ol class="am-opts" type="a"><li>Data collection</li><li>Study implementation</li><li>Data entry</li><li>Data analysis</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Data collection</b><p>Explanation from the book: The file lists step 8: data collection.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R17 — Data collection tools mentioned in the file include:<ol class="am-opts" type="a"><li>Google form online survey, mails, phone, etc.</li><li>Only google form</li><li>Only mails</li><li>Only phone</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Google form online survey, mails, phone, etc.</b><p>Explanation from the book: The file lists data collection tools: google form online survey, mails, phone, etc.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R18 — Step 9 in research, according to the file, is:<ol class="am-opts" type="a"><li>Data entry</li><li>Data collection</li><li>Data analysis</li><li>Writing manuscript</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Data entry</b><p>Explanation from the book: The file lists step 9: data entry.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R19 — Data entry, according to the file, uses:<ol class="am-opts" type="a"><li>MS Excel, Google sheets, etc.</li><li>Only MS Excel</li><li>Only Google sheets</li><li>Neither Excel nor Google sheets</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: MS Excel, Google sheets, etc.</b><p>Explanation from the book: The file states data entry using MS Excel, Google sheets, etc.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R20 — Step 10 in research, according to the file, is:<ol class="am-opts" type="a"><li>Data analysis</li><li>Data entry</li><li>Writing manuscript</li><li>Publication</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Data analysis</b><p>Explanation from the book: The file lists step 10: data analysis.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R21 — Data analysis, according to the file, includes:<ol class="am-opts" type="a"><li>Interpretation of the statistical analysis results, and running the basic statistical tests on some statistical analysis software</li><li>Only interpretation, with no tests</li><li>Only running tests, with no interpretation</li><li>Neither interpretation nor tests</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Interpretation of the statistical analysis results, and running the basic statistical tests on some statistical analysis software</b><p>Explanation from the book: The file states data analysis: interpretation of statistical analysis results, running basic statistical tests on software.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R22 — Statistical analysis software mentioned in the file includes:<ol class="am-opts" type="a"><li>SPSS, R, STATA, SAS, etc.</li><li>Only SPSS</li><li>Only R</li><li>Only SAS</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: SPSS, R, STATA, SAS, etc.</b><p>Explanation from the book: The file lists software: SPSS, R, STATA, SAS, etc.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R23 — Step 11 in research, according to the file, is:<ol class="am-opts" type="a"><li>Writing manuscript</li><li>Data analysis</li><li>Publication</li><li>Data entry</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Writing manuscript</b><p>Explanation from the book: The file lists step 11: writing manuscript.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R24 — Writing manuscript, according to the file, requires:<ol class="am-opts" type="a"><li>Following the standard reporting checklists, following the scientific writing rules, and English language proficiency</li><li>Only following checklists</li><li>Only following writing rules</li><li>Only English proficiency</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Following the standard reporting checklists, following the scientific writing rules, and English language proficiency</b><p>Explanation from the book: The file lists step 11 requirements: following standard reporting checklists, scientific writing rules, English language proficiency.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R25 — Step 12 in research, according to the file, is:<ol class="am-opts" type="a"><li>Publication</li><li>Writing manuscript</li><li>Data analysis</li><li>Data entry</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Publication</b><p>Explanation from the book: The file lists step 12: publication.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R26 — Publication, according to the file, requires:<ol class="am-opts" type="a"><li>Presentation skills, experience in journal selection, and experience in addressing reviewers&#x27; comments</li><li>Only presentation skills</li><li>Only journal selection</li><li>Only addressing reviewers&#x27; comments</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Presentation skills, experience in journal selection, and experience in addressing reviewers&#x27; comments</b><p>Explanation from the book: The file lists step 12 requirements: presentation skills, experience in journal selection, experience in addressing reviewers&#x27; comments.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R27 — The order of the first three steps, according to the file, is:<ol class="am-opts" type="a"><li>Developing a research idea, reviewing the literature, formulating the hypothesis</li><li>Reviewing literature, developing idea, formulating hypothesis</li><li>Formulating hypothesis, developing idea, reviewing literature</li><li>Developing idea, formulating hypothesis, reviewing literature</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Developing a research idea, reviewing the literature, formulating the hypothesis</b><p>Explanation from the book: The file orders steps 1-3: developing idea, reviewing literature, formulating hypothesis.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R28 — The order of steps 5 to 7, according to the file, is:<ol class="am-opts" type="a"><li>Piloting the study, gaining ethical approval, study implementation</li><li>Gaining ethical approval, piloting, implementation</li><li>Study implementation, piloting, ethical approval</li><li>Piloting, study implementation, ethical approval</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Piloting the study, gaining ethical approval, study implementation</b><p>Explanation from the book: The file orders steps 5-7: piloting, gaining ethical approval, study implementation.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R29 — The order of the last three steps, according to the file, is:<ol class="am-opts" type="a"><li>Data analysis, writing manuscript, publication</li><li>Writing manuscript, data analysis, publication</li><li>Publication, writing manuscript, data analysis</li><li>Data analysis, publication, writing manuscript</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Data analysis, writing manuscript, publication</b><p>Explanation from the book: The file orders steps 10-12: data analysis, writing manuscript, publication.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R30 — Step 1 is developing a research idea, requiring critical thinking, clinical background, keen observation during clinical practice, and reading clinical research.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as listed in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R31 — Step 2 is reviewing the literature, requiring finding keywords, developing a search strategy, and searching medical electronic databases.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as listed in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R32 — Step 3 is formulating the hypothesis, requiring awareness of the types of hypotheses.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as listed in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R33 — Step 4 is planning for the study, requiring discussion with your team and writing the study protocol according to the institution template.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as listed in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R34 — Step 5 is piloting the study, to find potential problems not considered in the study protocol.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R35 — Step 6 is gaining ethical approval, complying with the institution Ethics Committee or Institutional Review Board.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R36 — Step 7 study implementation includes screening, subjects enrollment, implementation of intervention, data collection, and data entry.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as listed in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R37 — Data collection tools include google form online survey, mails, phone, etc.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as listed in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R38 — Data entry uses MS Excel, Google sheets, etc.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R39 — Writing manuscript requires following standard reporting checklists, scientific writing rules, and English language proficiency.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as listed in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R40 — Publication requires presentation skills, experience in journal selection, and experience in addressing reviewers&#x27; comments.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as listed in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 3 - Step of Research</span><div class="fq">R41 — Step 1 is publication and step 12 is developing a research idea.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: False</b><p>Explanation from the book: False: the file lists step 1 developing a research idea and step 12 publication.</p></div></div>
+  </div>
+  <!-- GOOGLE FORMS ROUNDS -->
+  <div class="card" id="rounds-sec">
+    <h2>Google Forms Rounds</h2>
+    <p class="note">Two Google Forms rounds for this module — the Special Notes round and the earlier chapter round. Each Form opens in a new tab; enter your name and course number in the Form itself.</p>
+    <div class="rounds">
+      <a class="round" href="https://docs.google.com/forms/d/e/1FAIpQLSfcTt3Je06IlRLEmPiWLmNDah_tEitXt-91DgqYZMaRTfrMmw/viewform" target="_blank" rel="noopener">
+        <span class="round-tag">Special Notes round</span>
+        <span class="round-title">بحث 3 - Step of Research (Special Notes)</span>
+        <span class="round-meta">9 questions • Google Form</span>
+      </a>
+      <a class="round" href="https://docs.google.com/forms/d/1CQ-_Vioa2TSuq8lcoVbQIeJI4NW39EZerPpy3Y0mWrM/viewform" target="_blank" rel="noopener">
+        <span class="round-tag">Earlier chapter round</span>
+        <span class="round-title">بحث 3 - Step of Research</span>
+        <span class="round-meta">41 questions • Google Form</span>
+      </a>
+    </div>
+  </div>
+
+  <footer>O.Nursing • Dr: Abdullah Shawky<br>Questions from the lecture content and the exam banks<br><b style="color:#1b3a5c;">Questions are exclusive to O.Nursing — no copying or sharing</b></footer>
+  <div id="print-note">Questions are exclusive to O.Nursing — no copying or sharing</div>
+</div>
+
+<script>
+/* Google Forms Rounds data (Phase 10): the OLD Form’s questions,
+   read-only. One group per Form round; cards follow the Special
+   AM_MCQ pattern (options on front, correct answer + the Form’s own
+   feedback on the back, src = round label). */
+const ROUNDS_DATA = {"module":3,"formId":"1CQ-_Vioa2TSuq8lcoVbQIeJI4NW39EZerPpy3Y0mWrM","formTitle":"بحث 3 - Step of Research","total":41,"groups":[{"label":"بحث 3 - Step of Research","name":"بحث 3 - Step of Research — 41 questions","trueCount":41,"cards":[{"id":"r3f-01","q":"Step 1 in research, according to the file, is:","options":["Developing a research idea","Reviewing the literature","Formulating the hypothesis","Planning for the study"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 1: developing a research idea.","explainWrong":"Explanation from the book: The file lists step 1: developing a research idea.","src":"بحث 3 - Step of Research"},{"id":"r3f-02","q":"Developing a research idea requires, according to the file:","options":["Critical thinking, clinical background, being a keen observer during clinical practice, and reading clinical research","Only critical thinking","Only clinical background","Only reading clinical research"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 1 requirements: critical thinking, clinical background, keen observer during clinical practice, reading clinical research.","explainWrong":"Explanation from the book: The file lists step 1 requirements: critical thinking, clinical background, keen observer during clinical practice, reading clinical research.","src":"بحث 3 - Step of Research"},{"id":"r3f-03","q":"Step 2 in research, according to the file, is:","options":["Reviewing the literature","Developing a research idea","Formulating the hypothesis","Piloting the study"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 2: reviewing the literature.","explainWrong":"Explanation from the book: The file lists step 2: reviewing the literature.","src":"بحث 3 - Step of Research"},{"id":"r3f-04","q":"Reviewing the literature requires, according to the file:","options":["Finding keywords of the research question, developing the search strategy, searching medical electronic databases, and using key words","Only finding keywords","Only searching one database","Only developing a search strategy, with no searching"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 2 requirements: finding keywords, developing search strategy, searching medical electronic databases, using key words.","explainWrong":"Explanation from the book: The file lists step 2 requirements: finding keywords, developing search strategy, searching medical electronic databases, using key words.","src":"بحث 3 - Step of Research"},{"id":"r3f-05","q":"Medical electronic databases mentioned in the file for reviewing literature include:","options":["PubMed, Cochrane, Google Scholar, EBSCO, EMBASE, SCOPUS, Web of Knowledge, etc.","Only PubMed","Only Google Scholar","Only Cochrane"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists databases: PubMed, Cochrane, Google Scholar, EBSCO, EMBASE, SCOPUS, Web of Knowledge, etc.","explainWrong":"Explanation from the book: The file lists databases: PubMed, Cochrane, Google Scholar, EBSCO, EMBASE, SCOPUS, Web of Knowledge, etc.","src":"بحث 3 - Step of Research"},{"id":"r3f-06","q":"Step 3 in research, according to the file, is:","options":["Formulating the hypothesis","Reviewing the literature","Planning for the study","Piloting the study"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 3: formulating the hypothesis.","explainWrong":"Explanation from the book: The file lists step 3: formulating the hypothesis.","src":"بحث 3 - Step of Research"},{"id":"r3f-07","q":"Formulating the hypothesis requires, according to the file:","options":["Being aware of the types of hypotheses","Ignoring types of hypotheses","Only formulating, with no awareness","Only awareness, with no formulation"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 3 requirement: being aware of types of hypotheses.","explainWrong":"Explanation from the book: The file lists step 3 requirement: being aware of types of hypotheses.","src":"بحث 3 - Step of Research"},{"id":"r3f-08","q":"Step 4 in research, according to the file, is:","options":["Planning for the study","Formulating the hypothesis","Piloting the study","Gaining ethical approval"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 4: planning for the study.","explainWrong":"Explanation from the book: The file lists step 4: planning for the study.","src":"بحث 3 - Step of Research"},{"id":"r3f-09","q":"Planning for the study requires, according to the file:","options":["Discussing the study details with your team, and writing the study protocol according to the template of the institution","Only discussing details, with no protocol","Only writing a protocol, with no discussion","Neither discussion nor protocol"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 4 requirements: discussing study details with team, writing study protocol according to institution template.","explainWrong":"Explanation from the book: The file lists step 4 requirements: discussing study details with team, writing study protocol according to institution template.","src":"بحث 3 - Step of Research"},{"id":"r3f-10","q":"Step 5 in research, according to the file, is:","options":["Piloting the study","Planning for the study","Gaining ethical approval","Study implementation"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 5: piloting the study.","explainWrong":"Explanation from the book: The file lists step 5: piloting the study.","src":"بحث 3 - Step of Research"},{"id":"r3f-11","q":"Piloting the study, according to the file, means piloting the process of:","options":["Data collection, data entry, and data analysis to find potential problems that were not considered in the study protocol","Only data collection","Only data entry","Only data analysis"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states piloting: piloting data collection, data entry, data analysis to find potential problems not considered in protocol.","explainWrong":"Explanation from the book: The file states piloting: piloting data collection, data entry, data analysis to find potential problems not considered in protocol.","src":"بحث 3 - Step of Research"},{"id":"r3f-12","q":"Step 6 in research, according to the file, is:","options":["Gaining ethical approval","Piloting the study","Study implementation","Data collection"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 6: gaining ethical approval.","explainWrong":"Explanation from the book: The file lists step 6: gaining ethical approval.","src":"بحث 3 - Step of Research"},{"id":"r3f-13","q":"Gaining ethical approval, according to the file, means complying with:","options":["Requirements and guidelines of your institution Ethics Committee (EC) or Institutional Review Board (IRB)","Only your own guidelines, with no committee","Only EC, with no IRB","Only IRB, with no EC"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states step 6: complying with requirements and guidelines of institution Ethics Committee or Institutional Review Board.","explainWrong":"Explanation from the book: The file states step 6: complying with requirements and guidelines of institution Ethics Committee or Institutional Review Board.","src":"بحث 3 - Step of Research"},{"id":"r3f-14","q":"Step 7 in research, according to the file, is:","options":["Study implementation","Gaining ethical approval","Data collection","Data entry"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 7: study implementation.","explainWrong":"Explanation from the book: The file lists step 7: study implementation.","src":"بحث 3 - Step of Research"},{"id":"r3f-15","q":"Study implementation, for an interventional study, according to the file, includes clinical skills of:","options":["Screening, subjects enrollment, implementation of intervention, data collection, and data entry","Only screening","Only enrollment","Only intervention"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 7 clinical skills: screening, subjects enrollment, implementation of intervention, data collection, data entry.","explainWrong":"Explanation from the book: The file lists step 7 clinical skills: screening, subjects enrollment, implementation of intervention, data collection, data entry.","src":"بحث 3 - Step of Research"},{"id":"r3f-16","q":"Step 8 in research, according to the file, is:","options":["Data collection","Study implementation","Data entry","Data analysis"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 8: data collection.","explainWrong":"Explanation from the book: The file lists step 8: data collection.","src":"بحث 3 - Step of Research"},{"id":"r3f-17","q":"Data collection tools mentioned in the file include:","options":["Google form online survey, mails, phone, etc.","Only google form","Only mails","Only phone"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists data collection tools: google form online survey, mails, phone, etc.","explainWrong":"Explanation from the book: The file lists data collection tools: google form online survey, mails, phone, etc.","src":"بحث 3 - Step of Research"},{"id":"r3f-18","q":"Step 9 in research, according to the file, is:","options":["Data entry","Data collection","Data analysis","Writing manuscript"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 9: data entry.","explainWrong":"Explanation from the book: The file lists step 9: data entry.","src":"بحث 3 - Step of Research"},{"id":"r3f-19","q":"Data entry, according to the file, uses:","options":["MS Excel, Google sheets, etc.","Only MS Excel","Only Google sheets","Neither Excel nor Google sheets"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states data entry using MS Excel, Google sheets, etc.","explainWrong":"Explanation from the book: The file states data entry using MS Excel, Google sheets, etc.","src":"بحث 3 - Step of Research"},{"id":"r3f-20","q":"Step 10 in research, according to the file, is:","options":["Data analysis","Data entry","Writing manuscript","Publication"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 10: data analysis.","explainWrong":"Explanation from the book: The file lists step 10: data analysis.","src":"بحث 3 - Step of Research"},{"id":"r3f-21","q":"Data analysis, according to the file, includes:","options":["Interpretation of the statistical analysis results, and running the basic statistical tests on some statistical analysis software","Only interpretation, with no tests","Only running tests, with no interpretation","Neither interpretation nor tests"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states data analysis: interpretation of statistical analysis results, running basic statistical tests on software.","explainWrong":"Explanation from the book: The file states data analysis: interpretation of statistical analysis results, running basic statistical tests on software.","src":"بحث 3 - Step of Research"},{"id":"r3f-22","q":"Statistical analysis software mentioned in the file includes:","options":["SPSS, R, STATA, SAS, etc.","Only SPSS","Only R","Only SAS"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists software: SPSS, R, STATA, SAS, etc.","explainWrong":"Explanation from the book: The file lists software: SPSS, R, STATA, SAS, etc.","src":"بحث 3 - Step of Research"},{"id":"r3f-23","q":"Step 11 in research, according to the file, is:","options":["Writing manuscript","Data analysis","Publication","Data entry"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 11: writing manuscript.","explainWrong":"Explanation from the book: The file lists step 11: writing manuscript.","src":"بحث 3 - Step of Research"},{"id":"r3f-24","q":"Writing manuscript, according to the file, requires:","options":["Following the standard reporting checklists, following the scientific writing rules, and English language proficiency","Only following checklists","Only following writing rules","Only English proficiency"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 11 requirements: following standard reporting checklists, scientific writing rules, English language proficiency.","explainWrong":"Explanation from the book: The file lists step 11 requirements: following standard reporting checklists, scientific writing rules, English language proficiency.","src":"بحث 3 - Step of Research"},{"id":"r3f-25","q":"Step 12 in research, according to the file, is:","options":["Publication","Writing manuscript","Data analysis","Data entry"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 12: publication.","explainWrong":"Explanation from the book: The file lists step 12: publication.","src":"بحث 3 - Step of Research"},{"id":"r3f-26","q":"Publication, according to the file, requires:","options":["Presentation skills, experience in journal selection, and experience in addressing reviewers' comments","Only presentation skills","Only journal selection","Only addressing reviewers' comments"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists step 12 requirements: presentation skills, experience in journal selection, experience in addressing reviewers' comments.","explainWrong":"Explanation from the book: The file lists step 12 requirements: presentation skills, experience in journal selection, experience in addressing reviewers' comments.","src":"بحث 3 - Step of Research"},{"id":"r3f-27","q":"The order of the first three steps, according to the file, is:","options":["Developing a research idea, reviewing the literature, formulating the hypothesis","Reviewing literature, developing idea, formulating hypothesis","Formulating hypothesis, developing idea, reviewing literature","Developing idea, formulating hypothesis, reviewing literature"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file orders steps 1-3: developing idea, reviewing literature, formulating hypothesis.","explainWrong":"Explanation from the book: The file orders steps 1-3: developing idea, reviewing literature, formulating hypothesis.","src":"بحث 3 - Step of Research"},{"id":"r3f-28","q":"The order of steps 5 to 7, according to the file, is:","options":["Piloting the study, gaining ethical approval, study implementation","Gaining ethical approval, piloting, implementation","Study implementation, piloting, ethical approval","Piloting, study implementation, ethical approval"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file orders steps 5-7: piloting, gaining ethical approval, study implementation.","explainWrong":"Explanation from the book: The file orders steps 5-7: piloting, gaining ethical approval, study implementation.","src":"بحث 3 - Step of Research"},{"id":"r3f-29","q":"The order of the last three steps, according to the file, is:","options":["Data analysis, writing manuscript, publication","Writing manuscript, data analysis, publication","Publication, writing manuscript, data analysis","Data analysis, publication, writing manuscript"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file orders steps 10-12: data analysis, writing manuscript, publication.","explainWrong":"Explanation from the book: The file orders steps 10-12: data analysis, writing manuscript, publication.","src":"بحث 3 - Step of Research"},{"id":"r3f-30","q":"Step 1 is developing a research idea, requiring critical thinking, clinical background, keen observation during clinical practice, and reading clinical research.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as listed in the file.","explainWrong":"Explanation from the book: True, as listed in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-31","q":"Step 2 is reviewing the literature, requiring finding keywords, developing a search strategy, and searching medical electronic databases.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as listed in the file.","explainWrong":"Explanation from the book: True, as listed in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-32","q":"Step 3 is formulating the hypothesis, requiring awareness of the types of hypotheses.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as listed in the file.","explainWrong":"Explanation from the book: True, as listed in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-33","q":"Step 4 is planning for the study, requiring discussion with your team and writing the study protocol according to the institution template.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as listed in the file.","explainWrong":"Explanation from the book: True, as listed in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-34","q":"Step 5 is piloting the study, to find potential problems not considered in the study protocol.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-35","q":"Step 6 is gaining ethical approval, complying with the institution Ethics Committee or Institutional Review Board.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-36","q":"Step 7 study implementation includes screening, subjects enrollment, implementation of intervention, data collection, and data entry.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as listed in the file.","explainWrong":"Explanation from the book: True, as listed in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-37","q":"Data collection tools include google form online survey, mails, phone, etc.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as listed in the file.","explainWrong":"Explanation from the book: True, as listed in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-38","q":"Data entry uses MS Excel, Google sheets, etc.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-39","q":"Writing manuscript requires following standard reporting checklists, scientific writing rules, and English language proficiency.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as listed in the file.","explainWrong":"Explanation from the book: True, as listed in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-40","q":"Publication requires presentation skills, experience in journal selection, and experience in addressing reviewers' comments.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as listed in the file.","explainWrong":"Explanation from the book: True, as listed in the file.","src":"بحث 3 - Step of Research"},{"id":"r3f-41","q":"Step 1 is publication and step 12 is developing a research idea.","options":["True","False"],"correct":1,"corrects":[1],"explain":"Explanation from the book: False: the file lists step 1 developing a research idea and step 12 publication.","explainWrong":"Explanation from the book: False: the file lists step 1 developing a research idea and step 12 publication.","src":"بحث 3 - Step of Research"}]}]};
+(function(){
+  var btns=document.querySelectorAll("#rounds-filter .lvl");
+  var cards=document.querySelectorAll(".rounds-card");
+  var count=document.getElementById("rounds-count");
+  function apply(g){
+    var shown=0;
+    cards.forEach(function(c){ var s=(g==="all"||c.dataset.group===g); c.style.display=s?"":"none"; if(s) shown++; });
+    if(count) count.textContent="Showing "+shown+" of "+ROUNDS_DATA.total+" cards";
+    btns.forEach(function(b){ b.classList.toggle("on", b.dataset.group===g); });
+  }
+  btns.forEach(function(b){ b.addEventListener("click", function(){ apply(b.dataset.group); }); });
+  apply("all");
+})();
+</script>
+
+<script>
+/* O.Nursing — Research Module 3 scored section (19 questions).
+   Same wording and same keys as the Module 3 PDF (Q1–Q19).
+   IDs are the PDF question numbers. Order: easy → medium → hard. */
+const QUESTIONS = [
+{id:1, level:"easy", type:"mcq", q:"The first step of the research is:",
+ options:["a. Reviewing the literature", "b. Formulating the hypothesis", "c. Developing a research idea", "d. Planning for the study"],
+ correct:2, hint:"The table lists the steps in order — step [1] comes first.",
+ explain:"Step [1] is <b>Developing a research idea</b> (Notes §1, §2)."},
+{id:3, level:"easy", type:"mcq", q:"Which step of the research requires being aware of the types of hypotheses?",
+ options:["a. Developing a research idea", "b. Reviewing the literature", "c. Formulating the hypothesis", "d. Planning for the study"],
+ correct:2, hint:"Which step's only requirement is about the types of hypotheses?",
+ explain:"Step [3] Formulating the hypothesis requires <b>being aware of the types of hypotheses</b> (Notes §2)."},
+{id:6, level:"easy", type:"mcq", q:"To find potential problems that were not considered in the study protocol you have to:",
+ options:["a. Piloting study", "b. Gaining Ethical approval", "c. Study implementation", "d. Data collection"],
+ correct:0, hint:"Which step looks for problems the protocol did not consider?",
+ explain:"Step [5] <b>Piloting the study</b> pilots the process of data collection, data entry and data analysis to find potential problems that were not considered in the study protocol (Notes §2)."},
+{id:7, level:"easy", type:"mcq", q:"Gaining ethical approval means complying with the requirements and guidelines of:",
+ options:["a. Your own guidelines only", "b. Your institution Ethics Committee (EC) or Institutional Review Board (IRB)", "c. The study team only", "d. The journal reviewers"],
+ correct:1, hint:"Ethical approval means complying with a committee's requirements — which committee?",
+ explain:"Gaining ethical approval means complying with the requirements and guidelines of your institution <b>Ethics Committee (EC) or Institutional Review Board (IRB)</b> (Notes §2, step [6])."},
+{id:10, level:"easy", type:"mcq", q:"Data entry uses:",
+ options:["a. Google form online survey, mails, phone", "b. MS Excel, Google sheets, etc.", "c. SPSS, R, STATA, SAS", "d. PubMed, Cochrane and Google Scholar"],
+ correct:1, hint:"Data entry uses spreadsheet tools — which two are named?",
+ explain:"Data entry uses <b>MS Excel, Google sheets, etc.</b> (Notes §2, step [9]). MS Excel is a data-entry tool, not a data-collection tool."},
+{id:15, level:"easy", type:"tf", q:"The last step in research is publication.",
+ correct:true, hint:"Count the steps — which one is last?",
+ explain:"TRUE — step [12] <b>Publication</b> is the last step of the research (Notes §1, §2)."},
+{id:16, level:"easy", type:"tf", q:"Gaining ethical approval is not required for doing research.",
+ correct:false, hint:"Is ethical approval optional?",
+ explain:"FALSE — gaining ethical approval <b>is required</b> for doing research (Notes §2, step [6]; trap §3)."},
+{id:2, level:"med", type:"mcq", q:"The second step of the research is:",
+ options:["a. Developing a research idea", "b. Reviewing the literature", "c. Formulating the hypothesis", "d. Piloting the study"],
+ correct:1, hint:"The step after developing the idea is the literature step.",
+ explain:"Step [2] is <b>Reviewing the literature</b> — it comes right after developing a research idea and before formulating the hypothesis (Notes §1)."},
+{id:4, level:"med", type:"mcq", q:"Searching Medical Electronic databases (PubMed, Cochrane, Google Scholar, EBSCO, EMBASE, SCOPUS, Web of Knowledge, etc.) and using key words are the step of:",
+ options:["a. Developing a research idea", "b. Reviewing the literature", "c. Formulating the hypothesis", "d. Planning for the study"],
+ correct:1, hint:"Searching databases and using key words belong to which step?",
+ explain:"<b>Reviewing the literature</b> requires finding the keywords, developing the search strategy, searching medical electronic databases and using key words (Notes §2, step [2])."},
+{id:5, level:"med", type:"mcq", q:"For planning the study you need to:",
+ options:["a. Discuss the study details with your team", "b. Write the study protocol according to the template of the institution", "c. (a and b)", "d. None of the above"],
+ correct:2, hint:"Planning has two requirements — both are needed.",
+ explain:"Planning for the study needs <b>both</b>: discussing the study details with your team AND writing the study protocol according to the template of the institution (Notes §2, step [4])."},
+{id:8, level:"med", type:"mcq", q:"Study implementation, if the study is interventional, includes clinical skills of:",
+ options:["a. Screening only", "b. Subjects enrollment only", "c. Screening, subjects enrollment, implementation of intervention, data collection, and data entry", "d. Data collection and data entry only"],
+ correct:2, hint:"Implementation in an interventional study lists five items.",
+ explain:"Study implementation (interventional) includes <b>screening, subjects enrollment, implementation of intervention, data collection, and data entry</b> (Notes §2, step [7])."},
+{id:9, level:"med", type:"mcq", q:"Which of the following are data collection tools mentioned in the book?",
+ options:["a. Google form online survey, mails, phone", "b. MS Excel and Google sheets", "c. SPSS, R, STATA and SAS", "d. Presentation skills and journal selection"],
+ correct:0, hint:"Data collection tools are the survey/phone/mail tools — not the spreadsheet or statistics tools.",
+ explain:"Data collection tools are <b>google form online survey, mails, phone</b> (Notes §2, step [8]). MS Excel is data entry; SPSS is data analysis."},
+{id:17, level:"med", type:"tf", q:"MS Excel, Google sheets, etc. are used for research data collection.",
+ correct:false, hint:"MS Excel and Google sheets — which step uses them?",
+ explain:"FALSE — MS Excel and Google sheets are tools of <b>data entry</b> [9], not data collection [8] (Notes §2; trap §3)."},
+{id:18, level:"med", type:"tf", q:"Finding the key words of the research question is required for formulating research hypothesis.",
+ correct:false, hint:"Finding key words — literature step or hypothesis step?",
+ explain:"FALSE — finding the key words of the research question is a requirement of <b>reviewing the literature</b> [2], not of formulating the hypothesis [3] (Notes §2; trap §3)."},
+{id:11, level:"hard", type:"mcq", q:"Data analysis includes:",
+ options:["a. Interpretation of the statistical analysis results, and running the basic statistical tests on some statistical analysis software", "b. Only interpretation, with no tests", "c. Only running tests, with no interpretation", "d. Data entry and data collection only"],
+ correct:0, hint:"Data analysis has two requirements — interpretation plus running tests.",
+ explain:"Data analysis includes <b>interpretation of the statistical analysis results</b> and <b>running the basic statistical tests</b> on software such as SPSS, R, STATA, SAS (Notes §2, step [10])."},
+{id:12, level:"hard", type:"mcq", q:"To write research manuscript you are required to:",
+ options:["a. Be experienced in addressing reviewers’ comments", "b. Interpret the statistical analysis results", "c. Follow the scientific writing rules", "d. Use statistical analysis software"],
+ correct:2, hint:"Manuscript requirements are checklists, writing rules and English — watch the publication distractors.",
+ explain:"Writing manuscript requires <b>following the scientific writing rules</b> (with the standard reporting checklists and English language proficiency). Addressing reviewers' comments is a <b>publication</b> requirement (Notes §2, steps [11]–[12]; trap §3)."},
+{id:13, level:"hard", type:"mcq", q:"Publication requires:",
+ options:["a. Presentation skills only", "b. Experience in journal selection only", "c. Presentation skills, experience in journal selection, and experience in addressing reviewers' comments", "d. Following the standard reporting checklists only"],
+ correct:2, hint:"Publication has three requirements — all three together.",
+ explain:"Publication requires <b>presentation skills, experience in journal selection, and experience in addressing reviewers' comments</b> (Notes §2, step [12])."},
+{id:14, level:"hard", type:"mcq", q:"Which step comes immediately before publication?",
+ options:["a. Data analysis", "b. Writing manuscript", "c. Data entry", "d. Data collection"],
+ correct:1, hint:"Publication is step [12] — what is step [11]?",
+ explain:"Step [11] <b>Writing manuscript</b> comes immediately before step [12] Publication (Notes §1)."},
+{id:19, level:"hard", type:"tf", q:"Experience in journal selection and presentation skills are requirements of writing manuscript.",
+ correct:false, hint:"Journal selection and presentation skills — manuscript or publication?",
+ explain:"FALSE — experience in journal selection and presentation skills are requirements of <b>publication</b> [12], not of writing manuscript [11] (Notes §2; trap §3)."}
+];
+</script>
+
+<script>
+/* ---- Server timer + Sheet (PLACEHOLDER — to be created) ----
+   TIMER_WEB_APP_URL: Apps Script web-app URL for the Research Module 3 timer.
+   Currently empty: no Apps Script project and no response Sheet exist yet for
+   this module, so NO Sheet ID is invented here. Until it is set, attempts are
+   recorded locally only (localStorage) and the results card says so plainly.
+   Expected server contract (same as the maternity timer v2): POST
+   {action:'start'|'progress'|'submit', name, courseNumber, mode, durationMin,
+   startedAt, answers, score, total} -> {ok, ...}. First start wins server-side. */
+const TIMER_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwhjC3j4tZPzEyGaSvmtsyX9LDr_HJvubcETBl6lrmKBkfMB9IAAlWUtHwBHgr0UhCvIw/exec";
+const TOTAL = 19;
+const LVL = {easy:"Easy", med:"Medium", hard:"Hard"};
+const LVLCLS = {easy:"easy", med:"med", hard:"hard"};
+const KEY = "onursing_res_m3_timed_v2";
+let selectedLvl = "all";
+let mode = "timed";
+let durationMin = 30;
+let queue = [], idx = 0, score = 0, answered = 0, results = [];
+let locked = false;
+let session = null; /* {name, courseNumber, mode, durationMin, startedAt} */
+let timerInt = null, deadlineMs = null, timeUp = false;
+
+function $(id){ return document.getElementById(id); }
+function loadProg(){ try{ return JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ return {}; } }
+function saveProg(p){ try{ localStorage.setItem(KEY, JSON.stringify(p)); }catch(e){} }
+function fmtDur(m){ return m >= 60 ? (m % 60 ? (Math.floor(m/60) + " h " + (m % 60) + " min") : (m/60) + " h") : m + " min"; }
+function fmtClock(ms){
+  if(ms < 0) ms = 0;
+  const s = Math.floor(ms/1000);
+  const h = Math.floor(s/3600), m = Math.floor((s%3600)/60), ss = s%60;
+  return (h? h+":" : "") + String(m).padStart(2,"0") + ":" + String(ss).padStart(2,"0");
+}
+function postJSON(payload){
+  if(!TIMER_WEB_APP_URL) return Promise.resolve({ok:false, local:true});
+  try{
+    return fetch(TIMER_WEB_APP_URL, {method:"POST", headers:{"Content-Type":"text/plain"}, body:JSON.stringify(payload)})
+      .then(r => r.json()).catch(() => ({ok:false}));
+  }catch(e){ return Promise.resolve({ok:false}); }
+}
+function refreshHome(){
+  const p = loadProg();
+  const done = p.done || {}, correct = p.correct || {};
+  const n = Object.keys(done).length;
+  const c = Object.keys(correct).length;
+  $("home-stats").textContent = (n ? ("Your progress: answered " + n + " of 19 — correct: " + c + (p.best!=null ? (" • Best score: " + p.best + "%") : "")) : "Start with Easy and work up — every question has a hint and an explanation.") + " • Google Forms Rounds: 41 flashcards.";
+  $("btn-resume").classList.toggle("hidden", !n || n>=19);
+}
+document.querySelectorAll("#levels .lvl").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    document.querySelectorAll("#levels .lvl").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on"); selectedLvl = b.dataset.lvl;
+  });
+});
+document.querySelectorAll(".mode-btn").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    document.querySelectorAll(".mode-btn").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on"); mode = b.dataset.mode;
+    $("dur-block").style.display = mode === "timed" ? "" : "none";
+  });
+});
+$("dur-slider").addEventListener("input", ()=>{
+  durationMin = parseInt($("dur-slider").value, 10);
+  $("dur-val").textContent = fmtDur(durationMin);
+  $("dur-custom").value = "";
+});
+$("dur-custom").addEventListener("input", ()=>{
+  const v = parseInt($("dur-custom").value, 10);
+  if(v >= 5 && v <= 300){ durationMin = v; $("dur-val").textContent = fmtDur(v) + " (custom)"; }
+});
+$("btn-start").addEventListener("click", ()=>startQuiz(false));
+$("btn-resume").addEventListener("click", ()=>startQuiz(true));
+
+  function readName(){ return $("reg-name").value.trim(); }
+function readCourseNumber(){ return $("reg-num").value.trim(); }
+
+function buildQueue(resume){
+  let pool = QUESTIONS.filter(q => selectedLvl==="all" || q.level===selectedLvl);
+  if(resume){
+    const p = loadProg(); const done = p.done || {};
+    pool = pool.filter(q => !done[q.id]);
+    if(!pool.length){ pool = QUESTIONS.filter(q => selectedLvl==="all" || q.level===selectedLvl); }
+  }
+  return pool.slice();
+}
+function startQuiz(resume){
+  const name = readName(), courseNumber = readCourseNumber();
+  if(!name || !courseNumber){
+    $("reg-err").textContent = "Please enter your name and course number first — both are required.";
+    if(!name) $("reg-name").focus(); else $("reg-num").focus();
+    return;
+  }
+  $("reg-err").textContent = "";
+  queue = buildQueue(resume); idx = 0; score = 0; answered = 0; results = []; timeUp = false;
+  session = {name:name, courseNumber:courseNumber, mode:mode, durationMin:mode==="timed" ? durationMin : 0, startedAt:new Date().toISOString()};
+  $("home").classList.add("hidden"); $("results").classList.add("hidden"); $("quiz").classList.remove("hidden");
+  postJSON({action:"start", name:name, courseNumber:courseNumber, mode:session.mode, durationMin:session.durationMin});
+  if(session.mode === "timed"){
+    deadlineMs = Date.now() + session.durationMin*60000;
+    $("q-timer").textContent = "⏱ " + fmtClock(deadlineMs - Date.now());
+    clearInterval(timerInt);
+    timerInt = setInterval(()=>{
+      const rem = deadlineMs - Date.now();
+      $("q-timer").textContent = "⏱ " + fmtClock(rem);
+      $("q-timer").classList.toggle("low", rem < 5*60000);
+      if(rem <= 0){ clearInterval(timerInt); timeUp = true; showResults(true); }
+    }, 1000);
+  } else {
+    $("q-timer").textContent = "⏱ Untimed";
+  }
+  renderQ();
+}
+function cur(){ return queue[idx]; }
+function renderQ(){
+  const q = cur(); locked = false;
+  $("prog-fill").style.width = (idx/queue.length*100) + "%";
+  $("q-count").textContent = "Question " + (idx+1) + " of " + queue.length + "  •  Q" + q.id;
+  $("q-badge").innerHTML = '<span class="badge '+LVLCLS[q.level]+'">'+LVL[q.level]+'</span>';
+  $("q-score").textContent = "Correct: " + score + " / " + answered;
+  $("q-stem").textContent = q.q;
+  $("q-hint").classList.remove("show"); $("q-hint").textContent = q.hint || "";
+  $("btn-hint").style.display = q.hint ? "" : "none";
+  const ex = $("q-explain"); ex.classList.remove("show","ok","no"); ex.innerHTML = "";
+  $("btn-next").classList.add("hidden"); $("btn-finish").classList.add("hidden");
+  const body = $("q-body"); body.innerHTML = "";
+  if(q.type === "mcq"){
+    const box = document.createElement("div"); box.className = "opts";
+    q.options.forEach((op,i)=>{
+      const b = document.createElement("button"); b.className = "opt"; b.textContent = op;
+      b.addEventListener("click", ()=>answerMcq(i, b)); box.appendChild(b);
+    });
+    body.appendChild(box);
+  } else if(q.type === "tf"){
+    const box = document.createElement("div"); box.className = "tf";
+    [["True", true], ["False", false]].forEach(([label, val])=>{
+      const b = document.createElement("button"); b.className = "opt"; b.textContent = label;
+      b.addEventListener("click", ()=>answerTf(val, b)); box.appendChild(b);
+    });
+    body.appendChild(box);
+  }
+}
+$("btn-hint").addEventListener("click", ()=>{ $("q-hint").classList.toggle("show"); });
+function markProgress(id, ok){
+  const p = loadProg(); p.done = p.done || {}; p.correct = p.correct || {};
+  p.done[id] = true; if(ok) p.correct[id] = true; saveProg(p);
+}
+function finishAnswer(ok){
+  answered++; if(ok) score++;
+  markProgress(cur().id, ok);
+  results.push({id:cur().id, ok:ok});
+  $("q-score").textContent = "Correct: " + score + " / " + answered;
+  showNav();
+}
+function showNav(){
+  if(idx < queue.length-1){ $("btn-next").classList.remove("hidden"); }
+  else { $("btn-finish").classList.remove("hidden"); }
+}
+function answerMcq(i, btn){
+  if(locked || timeUp) return; locked = true;
+  const q = cur(); const ok = (i === q.correct);
+  document.querySelectorAll("#q-body .opt").forEach((el, j)=>{
+    el.disabled = true;
+    if(j === q.correct) el.classList.add("correct");
+    if(j === i && !ok) el.classList.add("wrong");
+  });
+  const ex = $("q-explain");
+  ex.innerHTML = (ok ? "<b>✓ Correct.</b> " : "<b>✗ Wrong.</b> Correct answer: <b>" + q.options[q.correct] + "</b><br>") + q.explain;
+  ex.classList.add("show", ok ? "ok" : "no");
+  finishAnswer(ok);
+}
+function answerTf(val, btn){
+  if(locked || timeUp) return; locked = true;
+  const q = cur(); const ok = (val === q.correct);
+  document.querySelectorAll("#q-body .opt").forEach(el=>{
+    el.disabled = true;
+    const v = el.textContent === "True";
+    if(v === q.correct) el.classList.add("correct");
+    if(el === btn && !ok) el.classList.add("wrong");
+  });
+  const ex = $("q-explain");
+  ex.innerHTML = (ok ? "<b>✓ Correct.</b> " : "<b>✗ Wrong.</b> Correct answer: <b>" + (q.correct ? "True" : "False") + "</b><br>") + q.explain;
+  ex.classList.add("show", ok ? "ok" : "no");
+  finishAnswer(ok);
+}
+$("btn-next").addEventListener("click", ()=>{ idx++; renderQ(); });
+$("btn-finish").addEventListener("click", ()=>showResults(false));
+function showResults(timedOut){
+  clearInterval(timerInt);
+  $("quiz").classList.add("hidden"); $("results").classList.remove("hidden");
+  const total = results.length || 1;
+  const pct = Math.round(score/total*100);
+  $("res-pct").textContent = pct + "%";
+  const ring = $("ring-fg");
+  ring.style.strokeDashoffset = 408 - (408*pct/100);
+  const p = loadProg(); if(p.best==null || pct > p.best){ p.best = pct; saveProg(p); }
+  let msg = pct>=90 ? "Excellent! This module is yours." : pct>=70 ? "Very good — review the mistakes and you will be excellent." : pct>=50 ? "A good start — review the explanations and try again." : "Needs review — go back to the notes and try again.";
+  $("res-line").innerHTML = "You answered <b>" + score + "</b> of <b>" + total + "</b> correctly<br>" + msg + (timedOut ? "<br><b>Time is up — the attempt was submitted automatically.</b>" : "");
+  const elapsed = session ? Math.round((Date.now() - new Date(session.startedAt).getTime())/1000) : 0;
+  const serverNote = TIMER_WEB_APP_URL ? "Attempt sent to the server Sheet." : "Attempt saved on this device only — server Sheet not connected yet.";
+  $("res-meta").textContent = (session ? (session.name + " • Course no. " + session.courseNumber + " • " + (session.mode === "timed" ? "Timed " + fmtDur(session.durationMin) : "Untimed") + " • " + elapsed + " sec") : "") + " — " + serverNote;
+  if(session){
+    postJSON({action:"submit", name:session.name, courseNumber:session.courseNumber, startedAt:session.startedAt, mode:session.mode, durationMin:session.durationMin, score:score, total:total, status:timedOut ? "late/time-up" : "done", answers:results});
+  }
+  let rows = "<tr><th>Level</th><th>Correct</th><th>Of</th></tr>";
+  const agg = {easy:{t:0,c:0}, med:{t:0,c:0}, hard:{t:0,c:0}};
+  results.forEach(r=>{ const q = QUESTIONS.find(x=>x.id===r.id); if(!q) return; agg[q.level].t++; if(r.ok) agg[q.level].c++; });
+  ["easy","med","hard"].forEach(l=>{ if(agg[l].t) rows += "<tr><td>"+LVL[l]+"</td><td>"+agg[l].c+"</td><td>"+agg[l].t+"</td></tr>"; });
+  $("res-table").innerHTML = rows;
+}
+$("btn-retry").addEventListener("click", ()=>startQuiz(false));
+$("btn-home").addEventListener("click", ()=>{
+  $("results").classList.add("hidden"); $("home").classList.remove("hidden"); refreshHome();
+});
+/* Flashcard + Special reveal toggles */
+document.querySelectorAll(".flash .fbtn").forEach(b=>{
+  b.dataset.label = b.textContent;
+  b.addEventListener("click", ()=>{
+    const rev = b.parentElement.querySelector(".frev");
+    rev.classList.toggle("show");
+    b.textContent = rev.classList.contains("show") ? "Hide" : b.dataset.label;
+  });
+});
+refreshHome();
+</script>
+
+  <script>
+/* O.Nursing — QR-only protection: block copying, right-click, printing.
+   Attached at top level (not inside the Start handler). */
+document.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+document.addEventListener("copy", function(e){ e.preventDefault(); });
+document.addEventListener("cut", function(e){ e.preventDefault(); });
+document.addEventListener("dragstart", function(e){ e.preventDefault(); });
+document.addEventListener("keydown", function(e){
+  if((e.ctrlKey || e.metaKey) && ["c","x","u","s","p","a"].indexOf(e.key.toLowerCase()) !== -1){ e.preventDefault(); }
+});
+</script>
+</body>
+</html>
